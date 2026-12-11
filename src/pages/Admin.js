@@ -529,7 +529,9 @@ export default function Admin() {
                     {selectedSession.name}
                   </h3>
                   <span className="admin-chat-header-email">
-                    {selectedSession.email}
+                    <a href={`mailto:${selectedSession.email}`}>
+                      {selectedSession.email}
+                    </a>
                   </span>
                 </div>
                 <button

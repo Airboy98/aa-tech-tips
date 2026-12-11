@@ -969,21 +969,30 @@ input[type="date"].admin-tx-input::-webkit-date-and-time-value {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 36px;
-    height: 36px;
-    margin: 0 12px;
-    padding: 0;
-    background: var(--admin-fill);
-    border: 1px solid var(--admin-border);
-    border-radius: 8px;
-    color: #fff;
-    cursor: pointer;
+    align-self: stretch;
     flex-shrink: 0;
+    padding: 0 14px;
+    background: none;
+    border: none;
+    color: var(--admin-text-muted);
+    cursor: pointer;
+    transition:
+      color 0.15s,
+      background 0.15s;
     -webkit-tap-highlight-color: transparent;
+  }
+
+  .admin-back-btn {
+    border-right: 1px solid var(--admin-border-soft);
+  }
+
+  .admin-next-btn {
+    border-left: 1px solid var(--admin-border-soft);
   }
 
   .admin-back-btn:active,
   .admin-next-btn:active {
+    color: #fff;
     background: var(--admin-fill-hover);
   }
 
@@ -995,10 +1004,7 @@ input[type="date"].admin-tx-input::-webkit-date-and-time-value {
   /* Appointments */
   .admin-appt {
     padding: 0 12px 16px;
-  }
-
-  .admin-appt .admin-chat-header {
-    padding: 0 0 6px;
+    border-top: 1px solid var(--admin-border);
   }
 
   /* Transactions: each row becomes a card */

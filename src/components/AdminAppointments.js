@@ -77,6 +77,8 @@ export default function AdminAppointments({ adminPassword, hidden }) {
     (q) => !isAddressQuestion(q) && !isPhoneQuestion(q) && !isPackageQuestion(q),
   );
 
+  const selectedIndex = list.findIndex((a) => a.uri === selected?.uri);
+
   const select = (appt) => {
     setSelected(appt);
     setNotes(appt.notes);
@@ -192,7 +194,7 @@ export default function AdminAppointments({ adminPassword, hidden }) {
             Select an appointment to view details.
           </p>
         ) : (
-          <div className="admin-appt">
+          <>
             <div className="admin-chat-header">
               <button
                 onClick={() => setSelected(null)}
@@ -208,8 +210,18 @@ export default function AdminAppointments({ adminPassword, hidden }) {
                   <a href={`mailto:${selected.email}`}>{selected.email}</a>
                 </span>
               </div>
+              <button
+                onClick={() => select(list[selectedIndex + 1])}
+                disabled={selectedIndex >= list.length - 1}
+                className="admin-next-btn"
+              >
+                <span className="material-symbols-outlined" aria-hidden="true">
+                  chevron_right
+                </span>
+              </button>
             </div>
 
+            <div className="admin-appt">
             <dl className="admin-appt-details">
               <Field label="When">
                 {formatWhen(selected.start)}
@@ -338,7 +350,8 @@ export default function AdminAppointments({ adminPassword, hidden }) {
                 <span className="admin-appt-save-msg">Couldn't save</span>
               )}
             </div>
-          </div>
+            </div>
+          </>
         )}
       </div>
     </div>
