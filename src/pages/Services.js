@@ -53,8 +53,7 @@ export default function Services() {
               <li>Specific program training (ex: MS Office products)</li>
               <li>
                 Data backup/transfer (external drive not provided, refer to{" "}
-                <Link to="/tech101">Tech 101</Link> for
-                retailers)
+                <Link to="/tech101">Tech 101</Link> for retailers)
               </li>
               <li>
                 New device setup (smartphone, TV, printer, home network, etc.)
@@ -108,7 +107,9 @@ export default function Services() {
               <li>
                 Go to the store on your behalf based on your pre-defined needs
               </li>
-              <li>Accompany you to Micro Center, Best Buy, Apple Store, etc.</li>
+              <li>
+                Accompany you to Micro Center, Best Buy, Apple Store, etc.
+              </li>
               <li>
                 Find the right product for your needs and within your budget
               </li>
@@ -235,6 +236,40 @@ export default function Services() {
         </div>
       </Collapsible>
 
+      <h2>Privacy Protection</h2>
+      <Collapsible
+        trigger={<button className="collapsible-trigger">Details</button>}
+      >
+        <div className="package-grid">
+          <div className="package-card">
+            <h3>
+              <u>Data Removal</u>
+            </h3>
+            <h4>
+              <span className="package-price">$100/person</span>
+              <br />
+              <span className="package-payment">Zelle or Apple Pay</span>
+              <br />
+              Cut down on spam calls and texts by cleaning up your digital
+              footprint
+            </h4>
+            <ul>
+              <li>National Do Not Call Registry sign-up</li>
+              <li>Opt-out forms and verification steps handled for you</li>
+              <li>Removal from data brokers and people-search sites</li>
+              <li>Removal from marketing lists</li>
+            </ul>
+          </div>
+        </div>
+        <h5>
+          Email{" "}
+          <a href="mailto:services@aatechtips.com">
+            services@aatechtips.com
+          </a>{" "}
+          to request data removal
+        </h5>
+      </Collapsible>
+
       <h2>Priority Support</h2>
       <Collapsible
         trigger={<button className="collapsible-trigger">Details</button>}
@@ -279,8 +314,8 @@ export default function Services() {
         </div>
         <h5>
           Email{" "}
-          <a href="mailto:appointment@aatechtips.com">
-            appointment@aatechtips.com
+          <a href="mailto:services@aatechtips.com">
+            services@aatechtips.com
           </a>{" "}
           to request a priority support package
         </h5>
@@ -329,8 +364,8 @@ export default function Services() {
         </div>
         <h5>
           Email{" "}
-          <a href="mailto:appointment@aatechtips.com">
-            appointment@aatechtips.com
+          <a href="mailto:services@aatechtips.com">
+            services@aatechtips.com
           </a>{" "}
           to discuss your project
         </h5>
