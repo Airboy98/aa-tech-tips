@@ -1,7 +1,17 @@
 header {
   margin: 0px;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
 }
 
 .nav {
@@ -111,8 +121,11 @@ header {
   background-color: var(--foreground);
   border-radius: 10px;
   transform-origin: left center;
-  transition: opacity var(--animation-timing), width var(--animation-timing),
-    rotate var(--animation-timing), translate var(--animation-timing),
+  transition:
+    opacity var(--animation-timing),
+    width var(--animation-timing),
+    rotate var(--animation-timing),
+    translate var(--animation-timing),
     background-color var(--animation-timing);
 }
 
@@ -167,6 +180,28 @@ header {
 
 .sidebar .material-symbols-outlined {
   font-size: 26px;
+}
+
+.nav:has(.sidebar) {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+
+.sidebar {
+  flex: 1 0 100%;
+  padding: 0 0 0px;
+}
+
+.sidebar ul {
+  display: block;
+  columns: 5 150px;
+  column-gap: 0;
+}
+
+.sidebar li {
+  width: 150px;
+  border-radius: 8px;
+  break-inside: avoid;
 }
 
 .sidebar ul.menu-items {
