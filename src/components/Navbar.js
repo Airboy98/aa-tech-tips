@@ -7,6 +7,7 @@ export const MENU_PAGES = [
   { to: "/tech101", label: "Tech 101", icon: "school" },
   { to: "/computer", label: "Computer", icon: "computer" },
   { to: "/television", label: "Television", icon: "tv" },
+  { to: "/audio", label: "Audio", icon: "headphones" },
   { to: "/gaming", label: "Gaming", icon: "sports_esports" },
   { to: "/internet", label: "Internet", icon: "wifi" },
   { to: "/smartphone", label: "Smartphone", icon: "smartphone" },
@@ -24,9 +25,9 @@ export default function Navbar() {
   useEffect(() => {
     const handleResize = () => {
       // Adjust the value as needed to determine when to show the button
-      setshowBurger(window.innerWidth < 1100);
-      if (window.innerWidth >= 1100) {
-        setIsOpen(false); // Close the menu if the window width is greater than or equal to 1100
+      setshowBurger(window.innerWidth < 1200);
+      if (window.innerWidth >= 1200) {
+        setIsOpen(false); // Close the menu if the window width is greater than or equal to 1200
       }
     };
 
@@ -60,7 +61,10 @@ export default function Navbar() {
             <ul>
               {MENU_PAGES.map(({ to, label, icon }) => (
                 <CustomLink key={to} to={to} onClick={closeMenu}>
-                  <span className="material-symbols-outlined" aria-hidden="true">
+                  <span
+                    className="material-symbols-outlined"
+                    aria-hidden="true"
+                  >
                     {icon}
                   </span>
                   {label}
@@ -74,6 +78,7 @@ export default function Navbar() {
             <CustomLink to="/tech101">Tech 101</CustomLink>
             <CustomLink to="/computer">Computer</CustomLink>
             <CustomLink to="/television">Television</CustomLink>
+            <CustomLink to="/audio">Audio</CustomLink>
             <CustomLink to="/gaming">Gaming</CustomLink>
             <CustomLink to="/internet">Internet</CustomLink>
             <CustomLink to="/smartphone">Smartphone</CustomLink>

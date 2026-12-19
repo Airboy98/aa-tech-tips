@@ -900,78 +900,12 @@ export default function Internet() {
       </Collapsible>
       <h2>IoT (Internet of Things)</h2>
       <Collapsible
-        trigger={
-          <button className="collapsible-trigger">Smart Speakers</button>
-        }
-      >
-        <div className="package-grid">
-          <div className="package-card">
-            <h3>
-              <u>What They Do</u>
-            </h3>
-            <h4>Dedicated speaker for a voice assistant</h4>
-            <ul>
-              <li>Talk to a voice assistant, each summoned by name</li>
-              <li>Amazon's Alexa, Apple's Siri or Google's Gemini</li>
-              <li>
-                Ask questions, play music, set timers and control smart home
-                devices
-              </li>
-            </ul>
-          </div>
-          <div className="package-card">
-            <h3>
-              <u>Brands</u>
-            </h3>
-            <h4>Popular smart speakers</h4>
-            <div className="store-grid">
-              <a
-                className="store-tile logo-tile"
-                href="https://www.amazon.com/echo"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Amazon Echo"
-              >
-                <img src="images/iot/echo.png" alt="Amazon Echo" />
-              </a>
-              <a
-                className="store-tile logo-tile"
-                href="https://www.apple.com/homepod/"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Apple HomePod"
-              >
-                <img src="images/iot/homepod.png" alt="Apple HomePod" />
-              </a>
-              <a
-                className="store-tile logo-tile"
-                href="https://www.sonos.com/en-us/shop/smart-speakers"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Sonos"
-              >
-                <img src="images/iot/sonos.png" alt="Sonos" />
-              </a>
-              <a
-                className="store-tile logo-tile"
-                href="https://store.google.com/us/category/nest_speakers?hl=en-US"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Google Nest"
-              >
-                <img src="images/iot/nest.png" alt="Google Nest" />
-              </a>
-            </div>
-          </div>
-        </div>
-      </Collapsible>
-      <Collapsible
         trigger={<button className="collapsible-trigger">Smart Home</button>}
       >
         <div className="package-grid">
           <div className="package-card">
             <h3>
-              <u>Smart Home Apps</u>
+              <u>Apps</u>
             </h3>
             <h4>Unified control of smart devices</h4>
             <div className="store-grid">

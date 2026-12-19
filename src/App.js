@@ -3,6 +3,7 @@ import Home from "./pages/Home";
 import Tech101 from "./pages/Tech101";
 import Computer from "./pages/Computer";
 import Television from "./pages/Television";
+import Audio from "./pages/Audio";
 import Smartphone from "./pages/Smartphone";
 import Internet from "./pages/Internet";
 import Streaming from "./pages/Streaming";
@@ -33,6 +34,7 @@ function App() {
             <Route path="/tech101" element={<Tech101 />} />
             <Route path="/computer" element={<Computer />} />
             <Route path="/television" element={<Television />} />
+            <Route path="/audio" element={<Audio />} />
             <Route path="/gaming" element={<Gaming />} />
             <Route path="/internet" element={<Internet />} />
             <Route path="/smartphone" element={<Smartphone />} />

@@ -1,0 +1,20 @@
+.audio-brands td {
+  height: 85px;
+}
+
+.audio-brands img {
+  object-fit: cover;
+}
+
+@media (max-width: 480px) {
+  .package-card.file-types {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .file-types .package-table th,
+  .file-types .package-table td {
+    padding: 6px 2px;
+    letter-spacing: 0;
+  }
+}

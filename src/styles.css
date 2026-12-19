@@ -450,6 +450,10 @@ h5 {
   position: relative;
 }
 
+.hover-logos a {
+  -webkit-tap-highlight-color: transparent;
+}
+
 .hover-logos a::after {
   content: "";
   position: absolute;

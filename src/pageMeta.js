@@ -28,6 +28,11 @@ export const PAGE_META = {
     description:
       "Smart TV help: cast from your phone, install or delete TV apps, find your TV manufacturer's support and understand display inputs.",
   },
+  "/audio": {
+    title: "AA Tech Tips - Audio",
+    description:
+      "Headphone, speaker and record player tips, plus audio file types, free audiobooks, media players, music editing apps and how to rip CDs.",
+  },
   "/gaming": {
     title: "AA Tech Tips - Gaming",
     description:
