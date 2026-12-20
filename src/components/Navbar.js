@@ -11,6 +11,7 @@ export const MENU_PAGES = [
   { to: "/gaming", label: "Gaming", icon: "sports_esports" },
   { to: "/internet", label: "Internet", icon: "wifi" },
   { to: "/smartphone", label: "Smartphone", icon: "smartphone" },
+  { to: "/tablet", label: "Tablet", icon: "tablet" },
   { to: "/streaming", label: "Streaming", icon: "live_tv" },
   { to: "/wearable", label: "Wearable", icon: "watch" },
   { to: "/ai", label: "AI / SI", icon: "smart_toy" },
@@ -25,9 +26,9 @@ export default function Navbar() {
   useEffect(() => {
     const handleResize = () => {
       // Adjust the value as needed to determine when to show the button
-      setshowBurger(window.innerWidth < 1200);
-      if (window.innerWidth >= 1200) {
-        setIsOpen(false); // Close the menu if the window width is greater than or equal to 1200
+      setshowBurger(window.innerWidth < 1280);
+      if (window.innerWidth >= 1280) {
+        setIsOpen(false); // Close the menu if the window width is greater than or equal to 1280
       }
     };
 
@@ -82,6 +83,7 @@ export default function Navbar() {
             <CustomLink to="/gaming">Gaming</CustomLink>
             <CustomLink to="/internet">Internet</CustomLink>
             <CustomLink to="/smartphone">Smartphone</CustomLink>
+            <CustomLink to="/tablet">Tablet</CustomLink>
             <CustomLink to="/streaming">Streaming</CustomLink>
             <CustomLink to="/wearable">Wearable</CustomLink>
             <CustomLink to="/ai">AI / SI</CustomLink>

@@ -5,6 +5,7 @@ import Computer from "./pages/Computer";
 import Television from "./pages/Television";
 import Audio from "./pages/Audio";
 import Smartphone from "./pages/Smartphone";
+import Tablet from "./pages/Tablet";
 import Internet from "./pages/Internet";
 import Streaming from "./pages/Streaming";
 import Wearable from "./pages/Wearable";
@@ -38,6 +39,7 @@ function App() {
             <Route path="/gaming" element={<Gaming />} />
             <Route path="/internet" element={<Internet />} />
             <Route path="/smartphone" element={<Smartphone />} />
+            <Route path="/tablet" element={<Tablet />} />
             <Route path="/streaming" element={<Streaming />} />
             <Route path="/wearable" element={<Wearable />} />
             <Route path="/ai" element={<AI />} />

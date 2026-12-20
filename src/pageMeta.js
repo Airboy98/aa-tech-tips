@@ -48,6 +48,11 @@ export const PAGE_META = {
     description:
       "Step-by-step iPhone and Android tips: choosing a carrier, personal hotspot, photo editing, shared albums, wallpapers and passcodes.",
   },
+  "/tablet": {
+    title: "AA Tech Tips - Tablet",
+    description:
+      "Compare iPads, Android tablets, Kindles, Fire tablets and e-ink displays, with simple tips for choosing and using your tablet.",
+  },
   "/streaming": {
     title: "AA Tech Tips - Streaming",
     description:
