@@ -48,10 +48,10 @@ export default function Tablet() {
                   <td>Kindle Store</td>
                 </tr>
                 <tr>
-                  <td>Fire</td>
-                  <td>Videos and games on a budget</td>
-                  <td>Full color</td>
-                  <td>Amazon Appstore</td>
+                  <td>reMarkable</td>
+                  <td>Handwritten notes without distractions</td>
+                  <td>E-ink</td>
+                  <td>No app store</td>
                 </tr>
               </tbody>
             </table>
@@ -99,18 +99,15 @@ export default function Tablet() {
                 Pencil
               </li>
               <li>
-                <b>Samsung Galaxy Tab S:</b> Great for sketching and notes
+                <b>Android:</b> Great for sketching, notes and watching videos
               </li>
               <li>
-                <b>Kindle Scribe:</b> Best for readers who like to annotate
-                their books
+                <b>Kindle:</b> Best for readers on the go and want to avoid eye
+                strain
               </li>
               <li>
                 <b>reMarkable:</b> Simulates the pen on paper experience for
                 writing
-              </li>
-              <li>
-                <b>Fire:</b> Low-cost choice for coloring and puzzle apps
               </li>
             </ul>
           </div>
@@ -189,21 +186,59 @@ export default function Tablet() {
             <h3>
               <u>Models</u>
             </h3>
-            <h4>All of them run the same apps</h4>
+            <h4>All of them run iPadOS</h4>
             <ul>
               <li>
-                <b>iPad:</b> Lowest price and the best fit for most people
+                <b>
+                  <a
+                    href="https://www.apple.com/ipad-11/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    iPad
+                  </a>
+                  :
+                </b>{" "}
+                Lowest price and the best fit for most people
               </li>
               <li>
-                <b>iPad mini:</b> Smallest and lightest, easy to hold in one
-                hand
+                <b>
+                  <a
+                    href="https://www.apple.com/ipad-mini/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    iPad mini
+                  </a>
+                  :
+                </b>{" "}
+                Smallest and lightest, easy to hold in one hand
               </li>
               <li>
-                <b>iPad Air:</b> Faster, with a choice of 11 or 13-inch screens
+                <b>
+                  <a
+                    href="https://www.apple.com/ipad-air/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    iPad Air
+                  </a>
+                  :
+                </b>{" "}
+                Faster, with a choice of 11 or 13-inch screens
               </li>
               <li>
-                <b>iPad Pro:</b> Best screen and speed, made for professional
-                work
+                <b>
+                  <a
+                    href="https://www.apple.com/ipad-pro/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    iPad Pro
+                  </a>
+                  :
+                </b>{" "}
+                Best screen and speed, made for professional work
               </li>
             </ul>
           </div>
@@ -248,7 +283,7 @@ export default function Tablet() {
             <h3>
               <u>Use Sidecar</u>
             </h3>
-            <h4>Gives your Mac more room to work</h4>
+            <h4>Extend your Mac's screen real estate</h4>
             <ol>
               <li>Place your iPad next to your Mac and unlock it</li>
               <li>On your Mac, click the Apple menu in the top left corner</li>
@@ -299,6 +334,52 @@ export default function Tablet() {
       </Collapsible>
       <Collapsible
         trigger={
+          <button className="collapsible-trigger">Accessibility Options</button>
+        }
+      >
+        <div className="package-grid">
+          <div className="package-card">
+            <h3>
+              <u>Screen Narration</u>
+            </h3>
+            <h4>Your iPad reads to you</h4>
+            <ol>
+              <li>
+                Open <b>Settings</b>
+              </li>
+              <li>
+                Tap <b>Accessibility</b>
+              </li>
+              <li>
+                Tap <b>Read & Speak</b>
+              </li>
+              <li>
+                Tap <b>Speak Screen</b> and turn it on
+              </li>
+              <li>Open something to read, like an email or web page</li>
+              <li>
+                Swipe down with two fingers from the top of the screen to start
+                reading
+              </li>
+            </ol>
+          </div>
+          <div className="package-card">
+            <h3>
+              <u>Use Dictation</u>
+            </h3>
+            <h4>Speak to type</h4>
+            <ol>
+              <li>Tap where you want to type</li>
+              <li>Tap the microphone on the keyboard</li>
+              <li>Speak at your normal pace</li>
+              <li>Say "new line" to start a new line</li>
+              <li>Tap the microphone again to stop</li>
+            </ol>
+          </div>
+        </div>
+      </Collapsible>
+      <Collapsible
+        trigger={
           <button className="collapsible-trigger">Apps Side by Side</button>
         }
       >
@@ -340,12 +421,13 @@ export default function Tablet() {
                 To go back to one app at a time, select <b>Full Screen Apps</b>{" "}
                 in the same setting
               </li>
+              <li>Steps are for iPadOS 26 or later</li>
             </ul>
           </div>
         </div>
       </Collapsible>
       <Collapsible
-        trigger={<button className="collapsible-trigger">Larger Text</button>}
+        trigger={<button className="collapsible-trigger">Text and Zoom</button>}
       >
         <div className="package-grid">
           <div className="package-card">
@@ -397,8 +479,68 @@ export default function Tablet() {
           </div>
         </div>
       </Collapsible>
+      <Collapsible
+        trigger={<button className="collapsible-trigger">Find My iPad</button>}
+      >
+        <div className="package-grid">
+          <div className="package-card">
+            <h3>
+              <u>Turn On Find My</u>
+            </h3>
+            <h4>Do this before it goes missing</h4>
+            <ol>
+              <li>
+                Open <b>Settings</b>
+              </li>
+              <li>Tap your name at the top</li>
+              <li>
+                Tap <b>Find My</b>
+              </li>
+              <li>
+                Tap <b>Find My iPad</b> and turn it on
+              </li>
+              <li>
+                Turn on <b>Find My network</b> to find it even when it's offline
+              </li>
+              <li>
+                Turn on <b>Send Last Location</b> in case the battery runs low
+              </li>
+            </ol>
+          </div>
+          <div className="package-card">
+            <h3>
+              <u>If It Goes Missing</u>
+            </h3>
+            <h4>Use another device to look for it</h4>
+            <ul>
+              <li>
+                Open the <b>Find My</b> app on your iPhone or go to{" "}
+                <a
+                  href="https://www.icloud.com/find"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  iCloud.com/find
+                </a>{" "}
+                on any computer
+              </li>
+              <li>
+                <b>Play Sound:</b> Helps you find it around the house
+              </li>
+              <li>
+                <b>Lost Mode:</b> Locks your iPad and can show your phone number
+                to whoever finds it
+              </li>
+              <li>
+                If it was stolen, contact the police instead of going after it
+                yourself
+              </li>
+            </ul>
+          </div>
+        </div>
+      </Collapsible>
 
-      {/* <h2>Android</h2>
+      <h2>Android</h2>
       <Collapsible
         trigger={
           <button className="collapsible-trigger">Choosing a Model</button>
@@ -407,24 +549,61 @@ export default function Tablet() {
         <div className="package-grid">
           <div className="package-card">
             <h3>
-              <u>Popular Brands</u>
+              <u>Popular Models</u>
             </h3>
-            <h4>Made by many different companies</h4>
+            <h4>Hardware from reliable brands</h4>
             <ul>
               <li>
-                <b>Samsung Galaxy Tab A:</b> Affordable and good for everyday
-                use
+                <b>
+                  <a
+                    href="https://www.samsung.com/us/tablets/galaxy-tab-a/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Samsung Galaxy Tab A
+                  </a>
+                  :
+                </b>{" "}
+                Affordable and good for everyday use
               </li>
               <li>
-                <b>Samsung Galaxy Tab S:</b> Sharper screen and faster, with an
-                S Pen included on most models
+                <b>
+                  <a
+                    href="https://www.samsung.com/us/tablets/galaxy-tab-s/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Samsung Galaxy Tab S
+                  </a>
+                  :
+                </b>{" "}
+                Sharper screen and faster, with an S Pen included on most models
               </li>
               <li>
-                <b>Google Pixel Tablet:</b> Simple layout without extra apps
+                <b>
+                  <a
+                    href="https://www.amazon.com/b?node=221942416011"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Amazon Alexa Tablet
+                  </a>
+                  :
+                </b>{" "}
+                Replaces the Fire tablet, with Alexa and Kindle built in
               </li>
               <li>
-                <b>Lenovo Tab:</b> Budget-friendly choice for videos and
-                browsing
+                <b>
+                  <a
+                    href="https://www.lenovo.com/us/en/tablets/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Lenovo Tab
+                  </a>
+                  :
+                </b>{" "}
+                Budget-friendly choice for videos and browsing
               </li>
             </ul>
           </div>
@@ -439,11 +618,58 @@ export default function Tablet() {
                 bring over your contacts and photos
               </li>
               <li>
-                Avoid very cheap tablets from unknown brands since they can be
-                slow and rarely get updates
+                Avoid very cheap tablets from unknown brands since they use low
+                quality parts and get fewer updates
               </li>
-              <li>Check how many years of updates are promised</li>
+              <li>
+                Some apps on the Google Play Store aren't compatible with some
+                tablets
+              </li>
             </ul>
+          </div>
+        </div>
+      </Collapsible>
+      <Collapsible
+        trigger={
+          <button className="collapsible-trigger">Accessibility Options</button>
+        }
+      >
+        <div className="package-grid">
+          <div className="package-card">
+            <h3>
+              <u>Screen Narration</u>
+            </h3>
+            <h4>Your tablet reads to you</h4>
+            <ol>
+              <li>
+                Open <b>Settings</b>
+              </li>
+              <li>
+                Tap <b>Accessibility</b>
+              </li>
+              <li>
+                Tap <b>Select to Speak</b>, found under{" "}
+                <b>Vision enhancements</b> on Samsung
+              </li>
+              <li>Turn on the shortcut</li>
+              <li>Open something to read, like an email or web page</li>
+              <li>
+                Swipe up from the bottom with two fingers, or tap the
+                accessibility button, then tap the text you'd like to hear
+              </li>
+            </ol>
+          </div>
+          <div className="package-card">
+            <h3>
+              <u>Use Dictation</u>
+            </h3>
+            <h4>Speak to type</h4>
+            <ol>
+              <li>Tap where you want to type</li>
+              <li>Tap the microphone on the keyboard</li>
+              <li>Speak at your normal pace</li>
+              <li>Tap the microphone again to stop</li>
+            </ol>
           </div>
         </div>
       </Collapsible>
@@ -457,7 +683,7 @@ export default function Tablet() {
             <h3>
               <u>Split the Screen</u>
             </h3>
-            <h4>Great for following a recipe or taking notes</h4>
+            <h4>View 2 apps at once</h4>
             <ol>
               <li>Open the first app</li>
               <li>
@@ -489,7 +715,7 @@ export default function Tablet() {
         </div>
       </Collapsible>
       <Collapsible
-        trigger={<button className="collapsible-trigger">Larger Text</button>}
+        trigger={<button className="collapsible-trigger">Text and Zoom</button>}
       >
         <div className="package-grid">
           <div className="package-card">
@@ -506,7 +732,7 @@ export default function Tablet() {
               </li>
               <li>
                 Tap <b>Display size and text</b> or <b>Font size and style</b>{" "}
-                on Samsung
+                on Samsung tablets
               </li>
               <li>
                 Drag the <b>Font size</b> slider to the right
@@ -534,16 +760,82 @@ export default function Tablet() {
                 on Samsung
               </li>
               <li>Turn on the shortcut</li>
-              <li>Use the shortcut and tap where you'd like to zoom in</li>
+              <li>
+                Swipe up from the bottom with two fingers, or tap the
+                accessibility button, then tap where you'd like to zoom in
+              </li>
               <li>Drag two fingers to move around</li>
             </ol>
+          </div>
+        </div>
+      </Collapsible>
+      <Collapsible
+        trigger={
+          <button className="collapsible-trigger">Find My Tablet</button>
+        }
+      >
+        <div className="package-grid">
+          <div className="package-card">
+            <h3>
+              <u>Turn On Find Hub</u>
+            </h3>
+            <h4>Do this before it goes missing</h4>
+            <ol>
+              <li>
+                Open <b>Settings</b>
+              </li>
+              <li>
+                Tap <b>Security & privacy</b>
+              </li>
+              <li>
+                Tap <b>Lost device protection</b>, which may have a different
+                name on some brands
+              </li>
+              <li>
+                Tap <b>Find Hub</b>
+              </li>
+              <li>
+                Make sure <b>Allow device to be located</b> is turned on
+              </li>
+            </ol>
+          </div>
+          <div className="package-card">
+            <h3>
+              <u>If It Goes Missing</u>
+            </h3>
+            <h4>Use another device to look for it</h4>
+            <ul>
+              <li>
+                Open the <b>Find Hub</b> app on an Android phone or go to{" "}
+                <a
+                  href="https://www.google.com/android/find"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Find Hub
+                </a>{" "}
+                on any computer
+              </li>
+              <li>
+                <b>Play sound:</b> Rings for 5 minutes, even if the tablet is on
+                silent
+              </li>
+              <li>
+                <b>Mark as lost:</b> Locks your tablet and can show your phone
+                number to whoever finds it
+              </li>
+              <li>
+                If it was stolen, contact the police instead of going after it
+                yourself
+              </li>
+            </ul>
           </div>
         </div>
       </Collapsible>
       <h2>Kindle</h2>
       <Collapsible
         trigger={
-          <button className="collapsible-trigger">Choosing a Kindle</button>
+          <button className="collapsible-trigger">Choosing a Model</button>
         }
       >
         <div className="package-grid">
@@ -551,21 +843,72 @@ export default function Tablet() {
             <h3>
               <u>Models</u>
             </h3>
-            <h4>Made by Amazon for reading</h4>
+            <h4>All models use E-ink technology</h4>
             <ul>
               <li>
-                <b>Kindle:</b> Smallest and lowest price
+                <b>
+                  <a
+                    href="https://www.amazon.com/dp/B0FXJ8VZ39"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Kindle
+                  </a>
+                  :
+                </b>{" "}
+                Smallest and lowest price
               </li>
               <li>
-                <b>Kindle Paperwhite:</b> Larger screen and waterproof, the best
-                fit for most readers
+                <b>
+                  <a
+                    href="https://www.amazon.com/dp/B0GHTD6Q5C"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Kindle Paperwhite
+                  </a>
+                  :
+                </b>{" "}
+                Larger screen and waterproof, the best fit for most readers
               </li>
               <li>
-                <b>Kindle Colorsoft:</b> Shows book covers and pictures in color
+                <b>
+                  <a
+                    href="https://www.amazon.com/dp/B0GHT5P56N"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Kindle Colorsoft
+                  </a>
+                  :
+                </b>{" "}
+                Shows book covers and pictures in color
               </li>
               <li>
-                <b>Kindle Scribe:</b> Largest screen, with a pen for writing
-                notes
+                <b>
+                  <a
+                    href="https://www.amazon.com/kindlescribe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Kindle Scribe
+                  </a>
+                  :
+                </b>{" "}
+                Largest screen, with a pen for writing notes
+              </li>
+              <li>
+                <b>
+                  <a
+                    href="https://www.amazon.com/amazon-kids/shop-amazon-kids-kindles"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Kindle Kids
+                  </a>
+                  :
+                </b>{" "}
+                Comes with a kid-friendly cover and a year of children's books
               </li>
             </ul>
           </div>
@@ -575,7 +918,9 @@ export default function Tablet() {
             </h3>
             <h4>Before you buy</h4>
             <ul>
-              <li>Needs an Amazon account, but Kindle Unlimited is optional</li>
+              <li>
+                Needs an Amazon account, but a Kindle+ subscription is optional
+              </li>
               <li>Versions with ads on the lock screen cost less</li>
               <li>
                 Kindles from 2012 or earlier can no longer download new books
@@ -585,6 +930,46 @@ export default function Tablet() {
                 You can read Kindle books without a Kindle by using the free app
                 on a phone, tablet or computer
               </li>
+            </ul>
+          </div>
+        </div>
+      </Collapsible>
+      <Collapsible
+        trigger={<button className="collapsible-trigger">E-Ink Display</button>}
+      >
+        <div className="package-grid">
+          <div className="package-card">
+            <h3>
+              <u>How It Works</u>
+            </h3>
+            <h4>Looks like printed paper</h4>
+            <ul>
+              <li>
+                Uses tiny black and white particles instead of pixels on normal
+                screens
+              </li>
+              <li>Easy to read outside in bright sunlight</li>
+              <li>
+                Battery lasts for weeks since it mostly uses power when the page
+                changes
+              </li>
+              <li>
+                Most Kindles have a soft built-in light for reading in the dark
+              </li>
+            </ul>
+          </div>
+          <div className="package-card">
+            <h3>
+              <u>Good to Know</u>
+            </h3>
+            <h4>Made for reading</h4>
+            <ul>
+              <li>Too slow for watching videos or playing games</li>
+              <li>
+                Colors on the Colorsoft look softer than on a regular tablet
+              </li>
+              <li>The screen may flash when turning a page, which is normal</li>
+              <li>A faint leftover image usually clears after a page or two</li>
             </ul>
           </div>
         </div>
@@ -638,110 +1023,7 @@ export default function Tablet() {
           </div>
         </div>
       </Collapsible>
-      <h2>Fire Tablet</h2>
-      <Collapsible
-        trigger={
-          <button className="collapsible-trigger">
-            Choosing a Fire Tablet
-          </button>
-        }
-      >
-        <div className="package-grid">
-          <div className="package-card">
-            <h3>
-              <u>Models</u>
-            </h3>
-            <h4>Amazon's low-cost color tablets</h4>
-            <ul>
-              <li>
-                <b>Fire HD 8:</b> Small and light for reading and videos
-              </li>
-              <li>
-                <b>Fire HD 10:</b> Larger screen that's easier to see
-              </li>
-              <li>
-                <b>Fire Max 11:</b> Largest and fastest of the three
-              </li>
-              <li>
-                <b>Fire Kids:</b> Comes with a sturdy case and parental controls
-              </li>
-            </ul>
-          </div>
-          <div className="package-card">
-            <h3>
-              <u>Good to Know</u>
-            </h3>
-            <h4>How it differs from other tablets</h4>
-            <ul>
-              <li>
-                Apps come from the Amazon Appstore instead of Google Play, so
-                some are missing
-              </li>
-              <li>
-                Google apps like Gmail and YouTube can be opened in the web
-                browser
-              </li>
-              <li>Versions with ads on the lock screen cost less</li>
-              <li>
-                Amazon often lowers the price during Prime Day and Black Friday
-              </li>
-              <li>
-                A Fire tablet isn't a Kindle, but it can read Kindle books
-              </li>
-            </ul>
-          </div>
-        </div>
-      </Collapsible>
-      <Collapsible
-        trigger={
-          <button className="collapsible-trigger">Larger Text and Zoom</button>
-        }
-      >
-        <div className="package-grid">
-          <div className="package-card">
-            <h3>
-              <u>Make Text Bigger</u>
-            </h3>
-            <h4>Changes text throughout the tablet</h4>
-            <ol>
-              <li>
-                Open <b>Settings</b>
-              </li>
-              <li>
-                Tap <b>Display</b>
-              </li>
-              <li>
-                Tap <b>Font Size</b> and drag the slider
-              </li>
-              <li>
-                Go back and tap <b>Display Size</b> to make icons and buttons
-                bigger
-              </li>
-            </ol>
-          </div>
-          <div className="package-card">
-            <h3>
-              <u>Zoom In</u>
-            </h3>
-            <h4>Magnify anything on the screen</h4>
-            <ol>
-              <li>
-                Open <b>Settings</b>
-              </li>
-              <li>
-                Tap <b>Accessibility</b>
-              </li>
-              <li>
-                Tap <b>Screen Magnifier</b> and turn it on
-              </li>
-              <li>Tap the screen three times with one finger to zoom in</li>
-              <li>Drag two fingers to move around</li>
-              <li>Tap three times again to zoom out</li>
-            </ol>
-          </div>
-        </div>
-      </Collapsible>
-      <h2>E-Ink Displays</h2>
+      {/* <h2>E-Ink Displays</h2>
       <Collapsible
         trigger={<button className="collapsible-trigger">What Is E-Ink</button>}
       >

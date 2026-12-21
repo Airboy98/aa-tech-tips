@@ -51,7 +51,7 @@ export const PAGE_META = {
   "/tablet": {
     title: "AA Tech Tips - Tablet",
     description:
-      "Compare iPads, Android tablets, Kindles, Fire tablets and e-ink displays, with simple tips for choosing and using your tablet.",
+      "Compare iPads, Android tablets, Kindles and e-ink displays, with simple tips for choosing and using your tablet.",
   },
   "/streaming": {
     title: "AA Tech Tips - Streaming",
